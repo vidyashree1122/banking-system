@@ -1,0 +1,867 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    height: 100vp;
+}
+.navbarContainer{
+    height: 70px;
+    width: 100%;
+    background-color: #09637e;
+    display: flex;
+}
+.navbarContainer .logo{
+    height: 70px;
+    flex-basis: 15%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.logo img{
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+}
+.menu{
+    height: 60px;
+    flex-basis: 85%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.menu a{
+    color: aliceblue;
+    font-size: 18px;
+    text-decoration: none;
+}
+.menu a:hover{
+     border-bottom: 1px solid aliceblue;
+}
+
+
+
+/*  card 1 */
+
+.card1 {
+  text-align: center;
+  padding: 40px 20px;
+  background-color: #D6E3E5;
+  font-family: Arial, sans-serif;
+}
+
+.card1 p:first-child {
+  font-size: 16px;
+  color: #166B84;
+  letter-spacing: 1px;
+  font-weight: 600;
+}
+
+.card1 h2 {
+  font-size: 50px;
+  font-weight: 400;
+  color: #166B84;
+  margin-bottom: 50px;
+}
+
+.card1section {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.aside1,
+.aside2 {
+  width: 500px;
+  background: white;
+  padding: 35px;
+  border-radius: 25px;
+  text-align: left;
+  box-shadow: 0 4px 12px rgba(22, 107, 132, 0.15);
+  border-top: 6px solid #088395;
+}
+
+.aside1 h3,
+.aside2 h3 {
+  font-size: 34px;
+  font-weight: 500;
+  color: #166B84;
+  line-height: 1.4;
+  margin-bottom: 25px;
+}
+
+.aside1 p,
+.aside2 p {
+  font-size: 22px;
+  color: #555;
+  margin: 15px 0;
+}
+
+.aside1 button,
+.aside2 button {
+  padding: 15px 35px;
+  border-radius: 10px;
+  border: 2px solid #088395;
+  font-size: 18px;
+  cursor: pointer;
+  margin-right: 15px;
+  margin-top: 20px;
+  transition: 0.3s;
+}
+
+.aside1 button:first-of-type,
+.aside2 button:first-of-type {
+  background-color: #088395;
+  color: white;
+}
+
+.aside1 button:last-of-type,
+.aside2 button:last-of-type {
+  background: white;
+  color: #088395;
+}
+
+.aside1 button:hover,
+.aside2 button:hover {
+  transform: translateY(-2px);
+  background-color: #166B84;
+  color: white;
+}
+
+@media (max-width: 1100px) {
+  .card1section {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .aside1,
+  .aside2 {
+    width: 90%;
+  }
+
+  .card1 h2 {
+    font-size: 38px;
+  }
+}
+
+/*  card22 */
+
+.card2 {
+  background: #D6E3E5;
+  padding: 60px 80px;
+  font-family: Arial, sans-serif;
+}
+
+.subtitle {
+  font-size: 18px;
+  color: #166B84;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.card2 h2 {
+  font-size: 65px;
+  font-weight: 300;
+  color: #166B84;
+  margin-bottom: 50px;
+}
+
+.goal-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.goal-card {
+  width: 700px;
+  background: white;
+  padding: 40px;
+  border-radius: 25px;
+  box-shadow: 0px 5px 20px rgba(8, 131, 149, 0.15);
+  border-top: 6px solid #088395;
+}
+
+.goal-card h3 {
+  font-size: 28px;
+  color: #166B84;
+  margin-bottom: 25px;
+}
+
+.goal-card label {
+  display: block;
+  color: #555;
+  margin-bottom: 8px;
+  font-size: 16px;
+}
+
+.goal-card select {
+  width: 100%;
+  padding: 18px;
+  border: 2px solid #7FB3B5;
+  border-radius: 12px;
+  font-size: 24px;
+  background: white;
+  color: #166B84;
+  outline: none;
+}
+
+.goal-card select:focus {
+  border-color: #088395;
+}
+
+.bottom-section {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  margin-top: 35px;
+}
+
+.bottom-section button {
+  background: #088395;
+  color: white;
+  border: none;
+  padding: 16px 35px;
+  border-radius: 12px;
+  font-size: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.bottom-section button:hover {
+  background: #166B84;
+}
+
+.users {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.avatars {
+  display: flex;
+}
+
+.avatars img {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  border: 3px solid white;
+  margin-left: -10px;
+}
+
+.avatars img:first-child {
+  margin-left: 0;
+}
+
+.users p {
+  color: #166B84;
+  font-size: 17px;
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+.goal-image img {
+  width: 600px;
+  border-radius: 25px;
+}
+
+@media (max-width: 1200px) {
+  .goal-section {
+    flex-direction: column;
+  }
+
+  .goal-card {
+    width: 100%;
+  }
+
+  .goal-image img {
+    width: 100%;
+    max-width: 500px;
+  }
+
+  .card2 h2 {
+    font-size: 42px;
+  }
+}
+
+/* Login and Register CSS */
+
+form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #D6E3E5;
+}
+
+fieldset {
+    width: 400px;
+    padding: 30px;
+    border: none;
+    border-top: 6px solid #088395;
+    border-radius: 15px;
+    background-color: white;
+    box-shadow: 0px 5px 15px rgba(22, 107, 132, 0.15);
+}
+
+legend {
+    font-size: 28px;
+    font-weight: bold;
+    color: #166B84;
+    padding: 0 10px;
+}
+
+label {
+    font-size: 16px;
+    font-weight: 600;
+    color: #166B84;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: 2px solid #b8d6d9;
+    border-radius: 8px;
+    outline: none;
+    box-sizing: border-box;
+    font-size: 15px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #088395;
+    box-shadow: 0px 0px 6px rgba(8, 131, 149, 0.3);
+}
+
+button {
+    padding: 12px 24px;
+    margin-right: 10px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+/* Submit Button */
+
+button:first-of-type {
+    background-color: #088395;
+    color: white;
+}
+
+button:first-of-type:hover {
+    background-color: #166B84;
+    transform: translateY(-2px);
+}
+
+/* Reset / Cancel Button */
+
+button:last-of-type {
+    background-color: #166B84;
+    color: white;
+}
+
+button:last-of-type:hover {
+    background-color: #0d4f61;
+    transform: translateY(-2px);
+}
+/* Create Account CSS */
+
+.create-account {
+  width: 100%;
+  min-height: 85vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #D6E3E5;
+}
+
+.create-account-header {
+  width: 420px;
+  padding: 35px;
+  border-radius: 20px;
+  background-color: white;
+  border-top: 6px solid #088395;
+  box-shadow: 0px 5px 18px rgba(22, 107, 132, 0.15);
+}
+
+.create-account-header h2 {
+  text-align: center;
+  color: #166B84;
+  margin-bottom: 25px;
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.create-account-header label {
+  font-size: 16px;
+  font-weight: 600;
+  color: #166B84;
+}
+
+.create-account-header input,
+.create-account-header select {
+  width: 100%;
+  padding: 12px;
+  margin-top: 8px;
+  border: 2px solid #b8d6d9;
+  border-radius: 10px;
+  outline: none;
+  font-size: 15px;
+  transition: 0.3s;
+  box-sizing: border-box;
+}
+
+.create-account-header input:focus,
+.create-account-header select:focus {
+  border-color: #088395;
+  box-shadow: 0px 0px 6px rgba(8, 131, 149, 0.3);
+}
+
+.create-account-header button {
+  width: 48%;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background-color: #088395;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.create-account-header button:hover {
+  background-color: #166B84;
+  transform: translateY(-2px);
+}
+
+.create-account-header button:last-child {
+  margin-left: 4%;
+  background-color: #166B84;
+}
+
+.create-account-header button:last-child:hover {
+  background-color: #0d4f61;
+}
+
+/* Display All Accounts */
+/* Accounts Page */
+
+.accounts-container {
+  width: 100%;
+  min-height: 100vh;
+  padding: 30px;
+  background: #D6E3E5;
+}
+
+/* Create Account Button */
+
+.accounts-header {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 30px;
+}
+
+.accounts-header button {
+  background: #088395;
+  border: none;
+  padding: 14px 24px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 4px 10px rgba(8, 131, 149, 0.2);
+}
+
+.accounts-header button:hover {
+  background: #166B84;
+  transform: translateY(-2px);
+}
+
+.accounts-header button a {
+  text-decoration: none;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+/* Cards Container */
+
+.accounts-card {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px;
+}
+
+/* Individual Account Card */
+
+.account-card {
+  width: 340px;
+  background: white;
+  border-radius: 25px;
+  padding: 28px;
+  border-top: 6px solid #088395;
+
+  box-shadow: 0px 8px 20px rgba(22, 107, 132, 0.15);
+
+  transition: 0.3s;
+}
+
+.account-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Account Name */
+
+.account-card h2 {
+  color: #166B84;
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  line-height: 1.4;
+}
+
+/* Text */
+
+.account-card p {
+  color: #555;
+  font-size: 16px;
+  margin: 10px 0;
+}
+
+/* Balance */
+
+.account-card h3 {
+  color: #088395;
+  font-size: 34px;
+  font-weight: bold;
+  margin: 20px 0;
+}
+
+/* Buttons Section */
+
+.card-buttons {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+/* Common Button Style */
+
+.card-buttons button {
+  border: none;
+  padding: 12px;
+  border-radius: 10px;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.card-buttons button:hover {
+  transform: translateY(-2px);
+}
+
+/* Deposit */
+
+.card-buttons button:nth-child(1) {
+  background: #088395;
+}
+
+.card-buttons button:nth-child(1):hover {
+  background: #166B84;
+}
+
+/* Withdraw */
+
+.card-buttons button:nth-child(2) {
+  background: #166B84;
+}
+
+.card-buttons button:nth-child(2):hover {
+  background: #0d4f61;
+}
+
+/* Transfer */
+
+.card-buttons button:nth-child(3) {
+  background: #0ea5a8;
+}
+
+.card-buttons button:nth-child(3):hover {
+  background: #0b7d80;
+}
+
+/* Delete */
+
+.card-buttons button:nth-child(4) {
+  background: #ef4444;
+}
+
+.card-buttons button:nth-child(4):hover {
+  background: #dc2626;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+  .accounts-container {
+    padding: 20px;
+  }
+
+  .accounts-card {
+    justify-content: center;
+  }
+
+  .account-card {
+    width: 100%;
+    max-width: 350px;
+  }
+
+  .accounts-header {
+    justify-content: center;
+  }
+}
+/* applylaon */
+
+
+.apply-loan-container {
+  width: 500px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: white;
+  border-radius: 20px;
+  border-top: 6px solid #088395;
+  box-shadow: 0px 5px 18px rgba(22, 107, 132, 0.15);
+}
+
+.apply-loan-container h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #166B84;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.apply-loan-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.apply-loan-container input,
+.apply-loan-container select {
+  padding: 12px;
+  border: 2px solid #b8d6d9;
+  border-radius: 10px;
+  font-size: 16px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.apply-loan-container input:focus,
+.apply-loan-container select:focus {
+  border-color: #088395;
+  box-shadow: 0px 0px 6px rgba(8, 131, 149, 0.3);
+}
+
+.loan-info {
+  background-color: #f4fbfc;
+  padding: 15px;
+  border-radius: 10px;
+  border-left: 5px solid #088395;
+}
+
+.loan-info h3 {
+  margin-bottom: 10px;
+  color: #166B84;
+}
+
+.loan-info p {
+  margin: 8px 0;
+  font-size: 15px;
+  color: #444;
+}
+
+.apply-loan-container button {
+  padding: 12px;
+  background-color: #088395;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.apply-loan-container button:hover {
+  background-color: #166B84;
+  transform: translateY(-2px);
+}
+
+/* loancard */
+.loans-container {
+  width: 100%;
+  min-height: 100vh;
+  padding: 40px;
+  background: #D6E3E5;
+}
+
+.loans-header {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 30px;
+}
+
+.loans-header button {
+  background: #088395;
+  border: none;
+  padding: 14px 24px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 4px 10px rgba(8,131,149,.2);
+}
+
+.loans-header button:hover {
+  background: #166B84;
+  transform: translateY(-2px);
+}
+
+.loans-header button a {
+  text-decoration: none;
+  color: white;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.loan-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px;
+}
+
+.loan-card {
+  width: 340px;
+  background: white;
+  border-radius: 25px;
+  padding: 35px;
+  border-top: 6px solid #088395;
+  box-shadow: 0px 8px 20px rgba(22,107,132,.15);
+  transition: .3s;
+}
+
+.loan-card:hover {
+  transform: translateY(-5px);
+}
+
+.loan-card h2 {
+  color: #166B84;
+  font-size: 26px;
+  margin-bottom: 18px;
+}
+
+.loan-card p {
+  color: #555;
+  font-size: 20px;
+}
+
+.transactions-container {
+  width: 100%;
+  min-height: 100vh;
+  padding: 30px;
+  background: #D6E3E5;
+}
+
+.transactions-container h2 {
+  color: #166B84;
+  font-size: 32px;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.transactions-container select {
+  padding: 12px 18px;
+  border: 2px solid #088395;
+  border-radius: 10px;
+  outline: none;
+  font-size: 15px;
+  margin-bottom: 25px;
+  background: white;
+  color: #166B84;
+  cursor: pointer;
+}
+
+.transactions-container table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0px 8px 20px rgba(22, 107, 132, 0.15);
+}
+
+.transactions-container thead {
+  background: #088395;
+  color: white;
+}
+
+.transactions-container thead td {
+  padding: 15px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.transactions-container tbody tr {
+  transition: 0.3s;
+}
+
+.transactions-container tbody tr:nth-child(even) {
+  background: #f4fbfc;
+}
+
+.transactions-container tbody tr:hover {
+  background: #d8f0f3;
+}
+
+.transactions-container tbody td {
+  padding: 14px;
+  text-align: center;
+  color: #444;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+/* Transaction Type Colors */
+
+.transactions-container tbody td:nth-child(2) {
+  font-weight: bold;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+  .transactions-container {
+    overflow-x: auto;
+  }
+
+  .transactions-container table {
+    min-width: 800px;
+  }
+
+  .transactions-container h2 {
+    font-size: 26px;
+  }
+}

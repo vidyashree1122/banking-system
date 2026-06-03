@@ -1,0 +1,180 @@
+{
+  "register": [
+    {
+      "username": "ajith",
+      "email": "ajith@gmail.com",
+      "password": "12345",
+      "phNum": "9874563210",
+      "id": "p26A0-7GWWY"
+    },
+    {
+      "username": "Vidya",
+      "email": "vidya1122vidya1122@gmail.com",
+      "password": "1234",
+      "phNum": "1234567891",
+      "id": "w0F6GWaBmak"
+    },
+    {
+      "username": "Vidya",
+      "email": "vidya1122vidya1122@gmail.com",
+      "password": "1234",
+      "phNum": "1234567891",
+      "id": "OTjmNn8lxuE"
+    },
+    {
+      "username": "vish",
+      "email": "v@gmail.com",
+      "password": "12345",
+      "phNum": "9876543211",
+      "id": "D1kfgJQNuNQ"
+    },
+    {
+      "username": "Vidyashree",
+      "email": "vidya1122vidya1122@gmail.com",
+      "password": "1234",
+      "phNum": "9876543211",
+      "id": "yhrdm_TMc-Q"
+    }
+  ],
+  "accounts": [
+    {
+      "AccName": "vish",
+      "Acctype": "Savings",
+      "InitialBalanace": 33000,
+      "id": "gi60gH9L-0I",
+      "InitialBalance": 33000
+    },
+    {
+      "AccName": "vidyashree",
+      "Acctype": "Credit",
+      "InitialBalanace": 1500,
+      "id": "vIj0xHPKyks"
+    },
+    {
+      "AccName": "xxx",
+      "Acctype": "Current",
+      "InitialBalanace": 2734,
+      "id": "qxyH6-4ibTM"
+    }
+  ],
+  "trasactions": [
+    {
+      "accountId": "gi60gH9L-0I",
+      "accountName": "vish",
+      "amount": "111",
+      "description": "",
+      "type": "Deposit",
+      "date": "5/28/2026, 12:17:11 PM",
+      "id": "mo6_aIoZnEI"
+    },
+    {
+      "accountId": "gi60gH9L-0I",
+      "accountName": "vish",
+      "amount": "2000",
+      "description": "",
+      "type": "Deposit",
+      "date": "6/1/2026, 11:14:56 AM",
+      "id": "zd8iJOnPDAU"
+    },
+    {
+      "accountName": "vish",
+      "fromAccountNo": "gi60gH9L-0I",
+      "fromAccountName": "vish",
+      "toAccountNo": "vIj0xHPKyks",
+      "toAccountName": "vidyashree",
+      "amount": "2000",
+      "description": "",
+      "type": "Transfer",
+      "date": "6/1/2026, 11:16:18 AM",
+      "id": "4TH9T-75xpM"
+    },
+    {
+      "accountName": "vish",
+      "fromAccountNo": "gi60gH9L-0I",
+      "fromAccountName": "vish",
+      "toAccountNo": "vIj0xHPKyks",
+      "toAccountName": "vidyashree",
+      "amount": "2000",
+      "description": "",
+      "type": "Transfer",
+      "date": "6/1/2026, 11:20:36 AM",
+      "id": "pAhdHPlfl8s"
+    },
+    {
+      "accountName": "vidyashree",
+      "fromAccountNo": "vIj0xHPKyks",
+      "fromAccountName": "vidyashree",
+      "toAccountNo": "qxyH6-4ibTM",
+      "toAccountName": "xxx",
+      "amount": "500",
+      "description": "",
+      "type": "Transfer",
+      "date": "6/1/2026, 11:21:03 AM",
+      "id": "3XErATzAVJU"
+    },
+    {
+      "accountId": "gi60gH9L-0I",
+      "accountName": "vish",
+      "amount": "3000",
+      "description": "",
+      "type": "Deposit",
+      "date": "6/2/2026, 11:47:22 AM",
+      "id": "kvj7iAfyABY"
+    },
+    {
+      "accountId": "gi60gH9L-0I",
+      "accountName": "vish",
+      "amount": "3000",
+      "description": "",
+      "type": "Deposit",
+      "date": "6/2/2026, 11:47:22 AM",
+      "id": "y3IA3486mzk"
+    },
+    {
+      "accountId": "qxyH6-4ibTM",
+      "accountName": "xxx",
+      "amount": "1234",
+      "description": "",
+      "type": "Deposit",
+      "date": "6/3/2026, 11:17:00 AM",
+      "id": "2ge2VrMh-Ik"
+    }
+  ],
+  "loans": [
+    {
+      "customerName": "vish",
+      "loanType": "Gold Loan",
+      "amount": "200000",
+      "interestRate": 7,
+      "status": "Pending",
+      "id": "1nWBapCk9i4"
+    },
+    {
+      "customerName": "vidyshree",
+      "loanType": "Education Loan",
+      "amount": "100000",
+      "interestRate": 8,
+      "status": "Pending",
+      "id": "7_1SEW7HVLw"
+    },
+    {
+      "customerName": "xxx",
+      "loanType": "Personal Loan",
+      "amount": "300000",
+      "interestRate": 11,
+      "tenure": "5 Years",
+      "status": "Pending",
+      "id": "x9afaW97eEU"
+    },
+    {
+      "customerName": "vish",
+      "loanType": "Home Loan",
+      "amount": "300000",
+      "interestRate": 8.5,
+      "tenure": "20 Years",
+      "status": "Pending",
+      "id": "etfhdxPEiKY"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
